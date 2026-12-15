@@ -2,7 +2,7 @@
   <Folder Name="/Solution Items/">
     <File Path=".gitignore" />
   </Folder>
-  <Project Path="Calc/Poker.Api.csproj" />
+  <Project Path="Poker.Api/Poker.Api.csproj" />
   <Project Path="Poker.Core/Poker.Core.csproj" />
   <Project Path="Poker.Engine/Poker.Engine.csproj" />
 </Solution>
